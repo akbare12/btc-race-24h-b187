@@ -13,5 +13,5 @@ A 24-hour BTC race bot that waits for a true washout, then buys the rebound in t
 
 ## Grade
 
-- Grade-local (driver process): net PnL +$PENDING, 4 trades, 0 rejected — re-grade identical (see grade log).
+- Grade-local (driver process): net PnL +$8.043006, 4 trades, win rate 100%, max DD 0.53%, 0 rejected, fee $0.454509 — re-grade identical (see grade log).
 - Wallet: AVkx6eab1CVSS1qN7Kbfgf5kHP5AinGZQvTrUXzgKZGh
